@@ -65,8 +65,15 @@
                                 @enderror
                             </div>
                             <div class="form-group">
-                                <label>NIK / No. KTP Pembeli <small class="text-muted">(Penting untuk kontrak leasing)</small></label>
-                                <input type="text" name="nik_pembeli" class="form-control" placeholder="16 digit nomor NIK KTP" value="{{ old('nik_pembeli') }}" maxlength="20">
+                                <div class="d-flex justify-content-between align-items-center mb-1">
+                                    <label class="mb-0">NIK / No. KTP Pembeli <small class="text-muted">(Penting untuk kontrak leasing)</small></label>
+                                    <small id="counterNik" class="text-muted font-weight-bold">0/16 digit</small>
+                                </div>
+                                <input type="text" name="nik_pembeli" id="inputNikPembeli" class="form-control @error('nik_pembeli') is-invalid @enderror" placeholder="16 digit nomor NIK KTP" value="{{ old('nik_pembeli') }}" maxlength="16" minlength="16" pattern="\d{16}" inputmode="numeric" title="NIK harus terdiri dari tepat 16 digit angka" oninput="validasiNik()">
+                                <div id="feedbackNikError" class="invalid-feedback" style="display: none;">NIK / No. KTP harus terdiri dari tepat 16 digit angka.</div>
+                                @error('nik_pembeli')
+                                    <div class="invalid-feedback d-block">{{ $message }}</div>
+                                @enderror
                             </div>
                             <div class="form-group">
                                 <label>No. HP / WhatsApp Pembeli</label>
@@ -330,7 +337,46 @@
         validasiStokDanHitungTotal();
     }
 
+    function validasiNik() {
+        const nikInput = document.getElementById('inputNikPembeli');
+        const counterNik = document.getElementById('counterNik');
+        const feedbackNik = document.getElementById('feedbackNikError');
+        if (!nikInput) return true;
+
+        // Pastikan hanya angka yang dapat diinput
+        nikInput.value = nikInput.value.replace(/\D/g, '').slice(0, 16);
+        const len = nikInput.value.length;
+
+        if (counterNik) {
+            counterNik.innerText = len + '/16 digit';
+            counterNik.className = (len === 16)
+                ? 'text-success font-weight-bold'
+                : (len > 0 ? 'text-danger font-weight-bold' : 'text-muted font-weight-bold');
+        }
+
+        if (len > 0 && len !== 16) {
+            nikInput.classList.add('is-invalid');
+            if (feedbackNik) {
+                feedbackNik.style.display = 'block';
+                feedbackNik.innerText = 'NIK / No. KTP harus tepat 16 digit angka (saat ini ' + len + ' digit).';
+            }
+            return false;
+        } else {
+            nikInput.classList.remove('is-invalid');
+            if (feedbackNik) feedbackNik.style.display = 'none';
+            return true;
+        }
+    }
+
     function handleFormSubmit(event) {
+        if (!validasiNik()) {
+            event.preventDefault();
+            const nikInput = document.getElementById('inputNikPembeli');
+            alert('NIK / No. KTP pembeli harus terdiri dari tepat 16 digit angka!');
+            if (nikInput) nikInput.focus();
+            return false;
+        }
+
         const select = document.getElementById('selectMotor');
         if (!select || select.selectedIndex < 0) return true;
 
@@ -352,6 +398,7 @@
     document.addEventListener("DOMContentLoaded", function() {
         toggleMetodePembayaran();
         validasiStokDanHitungTotal();
+        validasiNik();
     });
 </script>
 @endpush

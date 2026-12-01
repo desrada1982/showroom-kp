@@ -45,7 +45,7 @@ class TransaksiController extends Controller
         $request->validate([
             'motor_id' => 'required|exists:motors,id',
             'nama_pembeli' => 'required|string|max:100',
-            'nik_pembeli' => 'nullable|string|max:20',
+            'nik_pembeli' => 'nullable|digits:16',
             'no_telepon_pembeli' => 'nullable|string|max:20',
             'jumlah_beli' => 'required|integer|min:1',
             'tanggal' => 'required|date',
@@ -57,6 +57,8 @@ class TransaksiController extends Controller
             'angsuran_per_bulan' => 'nullable|numeric|min:0',
             'no_kontrak_leasing' => 'nullable|string|max:50',
             'catatan_transaksi' => 'nullable|string',
+        ], [
+            'nik_pembeli.digits' => 'NIK / No. KTP pembeli harus terdiri dari tepat 16 digit angka.',
         ]);
 
         // 2. Cari data motor yang dipilih
