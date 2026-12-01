@@ -182,7 +182,7 @@
                             </div>
                             <div class="form-group mb-0">
                                 <label class="small font-weight-bold">Catatan Opsi Leasing / Rekanan Finance (Opsional)</label>
-                                <textarea name="info_leasing" class="form-control" rows="2" placeholder="Contoh: Bisa diproses via Adira Finance, FIFGROUP, BAF. Promo DP mulai 15% atau potongan angsuran 2 bulan.">{{ old('info_leasing') }}</textarea>
+                                <textarea name="info_leasing" class="form-control" rows="2" placeholder="Contoh: Bisa diproses via Adira Finance. Promo DP mulai 15% atau potongan angsuran 2 bulan.">{{ old('info_leasing') }}</textarea>
                                 <small class="text-muted">Akan ditampilkan pada halaman rincian motor untuk memudahkan calon debitur.</small>
                             </div>
                         </div>

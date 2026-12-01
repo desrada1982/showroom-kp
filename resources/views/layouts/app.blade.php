@@ -6,6 +6,8 @@
   
   <!-- Judul halaman dinamis -->
   <title>@yield('title') &mdash; Kenanga Motor</title>
+  <link rel="icon" type="image/jpeg" href="{{ asset('assets/img/logo-kenanga.jpg') }}">
+  <link rel="shortcut icon" type="image/jpeg" href="{{ asset('assets/img/logo-kenanga.jpg') }}">
 
   <!-- General CSS Files -->
   <link rel="stylesheet" href="{{ asset('assets/modules/bootstrap/css/bootstrap.min.css') }}">

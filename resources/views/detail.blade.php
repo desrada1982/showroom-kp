@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     <title>Spesifikasi {{ $motor->nama_motor }} &mdash; Kenanga Motor</title>
+    <link rel="icon" type="image/jpeg" href="{{ asset('assets/img/logo-kenanga.jpg') }}">
+    <link rel="shortcut icon" type="image/jpeg" href="{{ asset('assets/img/logo-kenanga.jpg') }}">
     
     <!-- Google Fonts: Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -331,10 +333,6 @@
                             <label class="form-label small fw-bold text-dark mb-1">Mitra Leasing Resmi Rekanan Showroom:</label>
                             <div class="d-flex flex-wrap gap-2">
                                 <span class="badge bg-light text-dark border px-2 py-1"><i class="fas fa-building text-primary me-1"></i>ADIRA Finance</span>
-                                <span class="badge bg-light text-dark border px-2 py-1"><i class="fas fa-building text-danger me-1"></i>FIFGROUP</span>
-                                <span class="badge bg-light text-dark border px-2 py-1"><i class="fas fa-building text-warning-emphasis me-1"></i>BAF (Bussan Auto)</span>
-                                <span class="badge bg-light text-dark border px-2 py-1"><i class="fas fa-building text-info me-1"></i>OTO Multiartha</span>
-                                <span class="badge bg-light text-dark border px-2 py-1"><i class="fas fa-building text-success me-1"></i>Mandiri Utama Finance</span>
                             </div>
                         </div>
 
@@ -452,6 +450,9 @@
             </div>
         </div>
     </div>
+
+    <!-- Bootstrap 5 Bundle JS (Diperlukan untuk Tab Simulasi & Persyaratan) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
     <!-- Script Logika Interaktif -->
     <script>

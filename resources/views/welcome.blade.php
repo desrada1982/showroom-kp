@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     <title>Kenanga Motor &mdash; Jual Beli Motor Berkualitas & Terpercaya</title>
+    <link rel="icon" type="image/jpeg" href="{{ asset('assets/img/logo-kenanga.jpg') }}">
+    <link rel="shortcut icon" type="image/jpeg" href="{{ asset('assets/img/logo-kenanga.jpg') }}">
     
     <!-- Google Fonts: Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -233,9 +235,8 @@
     <!-- Navbar Fixed Top -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm py-3" style="background-color: var(--showroom-dark) !important;">
         <div class="container">
-            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#home">
-                <i class="fas fa-motorcycle text-primary"></i>
-                <span>Kenanga Motor</span>
+            <a class="navbar-brand d-flex align-items-center py-0" href="#home" title="Kenanga Motor">
+                <img src="{{ asset('assets/img/logo-kenanga.jpg') }}" alt="Kenanga Motor" style="height: 40px; width: auto; object-fit: contain; border-radius: 6px;">
             </a>
             <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
@@ -412,39 +413,11 @@
 
             <!-- Rekanan Lembaga Leasing Resmi -->
             <div class="row g-3 mb-5 justify-content-center reveal-on-scroll reveal-delay-1">
-                <div class="col-6 col-md-4 col-lg-2">
-                    <div class="bg-white p-3 rounded-3 border text-center h-100 shadow-sm d-flex flex-column justify-content-center">
+                <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+                    <div class="bg-white p-4 rounded-3 border text-center h-100 shadow-sm d-flex flex-column justify-content-center">
                         <i class="fas fa-landmark fa-2x text-primary mb-2"></i>
-                        <h6 class="fw-bold text-dark mb-1" style="font-size: 0.9rem;">ADIRA</h6>
-                        <small class="text-muted" style="font-size: 0.725rem;">Finance</small>
-                    </div>
-                </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <div class="bg-white p-3 rounded-3 border text-center h-100 shadow-sm d-flex flex-column justify-content-center">
-                        <i class="fas fa-handshake fa-2x text-danger mb-2"></i>
-                        <h6 class="fw-bold text-dark mb-1" style="font-size: 0.9rem;">FIFGROUP</h6>
-                        <small class="text-muted" style="font-size: 0.725rem;">Astra Financial</small>
-                    </div>
-                </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <div class="bg-white p-3 rounded-3 border text-center h-100 shadow-sm d-flex flex-column justify-content-center">
-                        <i class="fas fa-motorcycle fa-2x text-warning mb-2"></i>
-                        <h6 class="fw-bold text-dark mb-1" style="font-size: 0.9rem;">BAF</h6>
-                        <small class="text-muted" style="font-size: 0.725rem;">Bussan Auto</small>
-                    </div>
-                </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <div class="bg-white p-3 rounded-3 border text-center h-100 shadow-sm d-flex flex-column justify-content-center">
-                        <i class="fas fa-shield-alt fa-2x text-info mb-2"></i>
-                        <h6 class="fw-bold text-dark mb-1" style="font-size: 0.9rem;">OTO</h6>
-                        <small class="text-muted" style="font-size: 0.725rem;">Kredit Motor</small>
-                    </div>
-                </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <div class="bg-white p-3 rounded-3 border text-center h-100 shadow-sm d-flex flex-column justify-content-center">
-                        <i class="fas fa-briefcase fa-2x text-success mb-2"></i>
-                        <h6 class="fw-bold text-dark mb-1" style="font-size: 0.9rem;">MUF</h6>
-                        <small class="text-muted" style="font-size: 0.725rem;">Mandiri Utama Finance</small>
+                        <h6 class="fw-bold text-dark mb-1" style="font-size: 1rem;">ADIRA Finance</h6>
+                        <small class="text-muted" style="font-size: 0.775rem;">Mitra Leasing Resmi Kenanga Motor</small>
                     </div>
                 </div>
             </div>

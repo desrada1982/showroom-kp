@@ -145,7 +145,7 @@
                                     <input type="radio" id="metodeKredit" name="metode_pembayaran" value="Kredit" class="custom-control-input" onchange="toggleMetodePembayaran()" {{ old('metode_pembayaran') == 'Kredit' ? 'checked' : '' }}>
                                     <label class="custom-control-label font-weight-bold text-dark w-100" for="metodeKredit" style="cursor: pointer;">
                                         <i class="fas fa-hand-holding-usd text-primary mr-2"></i> Pembelian Kredit / Leasing
-                                        <small class="d-block text-muted font-weight-normal mt-1">Melalui lembaga pembiayaan rekanan (Adira, FIF, BAF, OTO, MUF, dll).</small>
+                                        <small class="d-block text-muted font-weight-normal mt-1">Melalui lembaga pembiayaan rekanan resmi (ADIRA Finance).</small>
                                     </label>
                                 </div>
                             </div>
@@ -166,13 +166,7 @@
                                         <label class="font-weight-bold">Pihak / Lembaga Leasing <span class="text-danger">*</span></label>
                                         <select name="nama_leasing" id="nama_leasing" class="form-control">
                                             <option value="">-- Pilih Lembaga Leasing --</option>
-                                            <option value="ADIRA Finance" {{ old('nama_leasing') == 'ADIRA Finance' ? 'selected' : '' }}>ADIRA Finance</option>
-                                            <option value="FIFGROUP" {{ old('nama_leasing') == 'FIFGROUP' ? 'selected' : '' }}>FIFGROUP (Federal International Finance)</option>
-                                            <option value="BAF (Bussan Auto Finance)" {{ old('nama_leasing') == 'BAF (Bussan Auto Finance)' ? 'selected' : '' }}>BAF (Bussan Auto Finance)</option>
-                                            <option value="OTO Kredit Motor" {{ old('nama_leasing') == 'OTO Kredit Motor' ? 'selected' : '' }}>OTO Kredit Motor (OTO Multiartha)</option>
-                                            <option value="Mandiri Utama Finance (MUF)" {{ old('nama_leasing') == 'Mandiri Utama Finance (MUF)' ? 'selected' : '' }}>Mandiri Utama Finance (MUF)</option>
-                                            <option value="BCA Multifinance" {{ old('nama_leasing') == 'BCA Multifinance' ? 'selected' : '' }}>BCA Multifinance</option>
-                                            <option value="Lainnya" {{ old('nama_leasing') == 'Lainnya' ? 'selected' : '' }}>Lainnya / Mitra Internal</option>
+                                            <option value="ADIRA Finance" {{ old('nama_leasing', 'ADIRA Finance') == 'ADIRA Finance' ? 'selected' : '' }}>ADIRA Finance</option>
                                         </select>
                                     </div>
                                 </div>
